@@ -13,8 +13,9 @@ MonoBehaviour:
   m_Name: LevelSequence
   m_EditorClassIdentifier: Assembly-CSharp::LevelSequence
   levels:
+  - Level1
   - Level2
-  - Level3
   - Level5
   - Level6
   - Level7
+  - 
